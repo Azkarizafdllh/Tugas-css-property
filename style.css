@@ -1,0 +1,39 @@
+
+
+div{
+    background-color: black;
+    width: 200px;
+    height: 200px;
+    display: inline;
+}
+
+span{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+    display: inline;
+}
+
+.kartu{
+    display: flex;
+    gap: 1rem;
+}
+ 
+.fixed-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #008CBA;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    height: 50px;
+    right: 50px;
+}
+
+.overflow{
+    border: 2px solid;
+    height: 75px;
+    overflow: scroll;
+}
